@@ -1,0 +1,1269 @@
+{
+  "rootFamilyId": "fam-root",
+  "featuredPersonId": "p-d7826728a",
+  "people": {
+    "p-d7826728a": {
+      "id": "p-d7826728a",
+      "slug": "shchukina-chistyakova-ekaterina-aleksandrovna-pd782672",
+      "name": "Щукина (Чистякова) Екатерина Александровна",
+      "gender": "female",
+      "birth": "1994-11-13",
+      "death": "",
+      "birthPlace": "Москва",
+      "deathPlace": "",
+      "residence": "Строгино, Жулебино",
+      "occupation": "Геодезист, преподаватель",
+      "education": "Государственный университет по землеустройству (ГУЗ)",
+      "educationLevel": "higher",
+      "rank": "кандидат технических наук",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [
+        {
+          "date": "2001",
+          "title": "Поступила в школу ГБОУ СОШ №705",
+          "description": ""
+        },
+        {
+          "date": "2012",
+          "title": "Окончила школу ГБОУ СОШ №705 с золотой медалью",
+          "description": ""
+        },
+        {
+          "date": "2012",
+          "title": "Поступила в университет",
+          "description": ""
+        },
+        {
+          "date": "2017",
+          "title": "Окончила университет",
+          "description": ""
+        },
+        {
+          "date": "02.08.2025",
+          "title": "Вышла замуж",
+          "description": ""
+        }
+      ],
+      "archives": [],
+      "photos": [],
+      "documents": [],
+      "parentFamilyId": "relfam-1nfx7qp"
+    },
+    "p-e0dbf858b": {
+      "id": "p-e0dbf858b",
+      "slug": "garshina-svetlana-nikolaevna-pe0dbf85",
+      "name": "Гаршина Светлана Николаевна",
+      "gender": "female",
+      "birth": "1973-11-14",
+      "death": "",
+      "birthPlace": "Москва",
+      "deathPlace": "",
+      "residence": "Строгино",
+      "occupation": "археолог, госслужащий",
+      "education": "Московский государственный институт культуры, Библиотекарь-библиограф",
+      "educationLevel": "higher",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "В МГИК поступала на учителя, но из-за отзыва лицензии на специальность в последний год обучения, получила диплом по другой, непедагогической, специальности.",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": [],
+      "parentFamilyId": "relfam-1851njg"
+    },
+    "p-571ebe35e": {
+      "id": "p-571ebe35e",
+      "slug": "chistyakov-aleksandr-aleksandrovich-p571ebe3",
+      "name": "Чистяков Александр Александрович",
+      "gender": "male",
+      "birth": "",
+      "death": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": []
+    },
+    "p-a30133bd4": {
+      "id": "p-a30133bd4",
+      "slug": "kostanyan-georgiy-karenovich-pa30133b",
+      "name": "Костанян Георгий Каренович",
+      "gender": "male",
+      "birth": "1969-01-24",
+      "death": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": []
+    },
+    "p-afb5b34f8": {
+      "id": "p-afb5b34f8",
+      "slug": "garshin-nikolay-yakovlevich-pafb5b34",
+      "name": "Гаршин Николай Яковлевич",
+      "gender": "male",
+      "birth": "1950-05-22",
+      "death": "2019-12-22",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": []
+    },
+    "p-b085668eb": {
+      "id": "p-b085668eb",
+      "slug": "garshina-khrapunova-nataliya-pavlovna-pb085668",
+      "name": "Гаршина (Храпунова) Наталия Павловна",
+      "gender": "female",
+      "birth": "1946-10-21",
+      "death": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": [],
+      "parentFamilyId": "relfam-1ytds9b"
+    },
+    "p-4bad11ef7": {
+      "id": "p-4bad11ef7",
+      "slug": "khrapunova-antonina-pavlovna-p4bad11e",
+      "name": "Храпунова Антонина Павловна",
+      "gender": "female",
+      "birth": "1940-03-17",
+      "death": "",
+      "birthPlace": "Москва",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "vocational",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": [],
+      "parentFamilyId": "relfam-1ytds9b"
+    },
+    "p-767183929": {
+      "id": "p-767183929",
+      "slug": "khravunov-pavel-ivanovich-p7671839",
+      "name": "Храпунов Павел Иванович",
+      "gender": "male",
+      "birth": "1910-07-12",
+      "death": "1994",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": []
+    },
+    "p-acc12cf57": {
+      "id": "p-acc12cf57",
+      "slug": "shchukin-gleb-georgievich-pacc12cf",
+      "name": "Щукин Глеб Георгиевич",
+      "gender": "unknown",
+      "birth": "1997-08-10",
+      "death": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": [],
+      "parentFamilyId": "relfam-1ixrfjv"
+    },
+    "p-9fd939ad4": {
+      "id": "p-9fd939ad4",
+      "slug": "shinkova-khrapunova-alla-pavlovna-p9fd939a",
+      "name": "Шинкова (Храпунова) Алла Павловна",
+      "gender": "female",
+      "birth": "1936-03-21",
+      "death": "2018",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": [],
+      "parentFamilyId": "relfam-1ytds9b"
+    },
+    "p-6666053e8": {
+      "id": "p-6666053e8",
+      "slug": "khrapunov-oleg-pavlovich-p6666053",
+      "name": "Храпунов Олег Павлович",
+      "gender": "male",
+      "birth": "1938",
+      "death": "2017",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": [],
+      "parentFamilyId": "relfam-1ytds9b"
+    },
+    "p-760ee6456": {
+      "id": "p-760ee6456",
+      "slug": "khrapunov-nikolay-pavlovich-p760ee64",
+      "name": "Храпунов Николай Павлович",
+      "gender": "male",
+      "birth": "?",
+      "death": "?",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": [],
+      "parentFamilyId": "relfam-1ytds9b"
+    },
+    "p-496cd5a8f": {
+      "id": "p-496cd5a8f",
+      "slug": "shinkov-aleksandr-p496cd5a",
+      "name": "Шинков Александр",
+      "gender": "male",
+      "birth": "?",
+      "death": "?",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": []
+    },
+    "p-a1cc02073": {
+      "id": "p-a1cc02073",
+      "slug": "khrapunova-lyubov-pa1cc020",
+      "name": "Храпунова Любовь",
+      "gender": "female",
+      "birth": "?",
+      "death": "?",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": []
+    },
+    "p-6fac29a88": {
+      "id": "p-6fac29a88",
+      "slug": "khrapunova-viktoriya-nikolaevna-p6fac29a",
+      "name": "Храпунова Виктория Николаевна",
+      "gender": "female",
+      "birth": "?",
+      "death": "?",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": [],
+      "parentFamilyId": "relfam-gpis79"
+    },
+    "p-c407556c5": {
+      "id": "p-c407556c5",
+      "slug": "garshina-veronika-nikolaevna-pc407556",
+      "name": "Гаршина Вероника Николаевна",
+      "gender": "female",
+      "birth": "1976-06-19",
+      "death": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": [],
+      "parentFamilyId": "relfam-1851njg"
+    },
+    "p-06eb946d5": {
+      "id": "p-06eb946d5",
+      "slug": "korneev-mikhail-nikolaevich-p06eb946",
+      "name": "Корнеев Михаил Николаевич",
+      "gender": "male",
+      "birth": "2009-11-26",
+      "death": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": [],
+      "parentFamilyId": "relfam-6fel1y"
+    },
+    "p-f731e37b4": {
+      "id": "p-f731e37b4",
+      "slug": "shchukin-georgiy-viktorovich-pf731e37",
+      "name": "Щукин Георгий Викторович",
+      "gender": "male",
+      "birth": "1967-11-25",
+      "death": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": [],
+      "parentFamilyId": "relfam-lglfyn"
+    },
+    "p-6304f0944": {
+      "id": "p-6304f0944",
+      "slug": "gorshkova-ekaterina-rudolfovna-p6304f09",
+      "name": "Горшкова Екатерина Рудольфовна",
+      "gender": "female",
+      "birth": "1970-08-23",
+      "death": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": []
+    },
+    "p-f464dbf4f": {
+      "id": "p-f464dbf4f",
+      "slug": "shchukina-anna-georgievna-pf464dbf",
+      "name": "Щукина Анна Георгиевна",
+      "gender": "female",
+      "birth": "2004-09-09",
+      "death": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": [],
+      "parentFamilyId": "relfam-1ixrfjv"
+    },
+    "p-dc25ad650": {
+      "id": "p-dc25ad650",
+      "slug": "shchukin-konstantin-viktorovich-pdc25ad6",
+      "name": "Щукин Константин Викторович",
+      "gender": "male",
+      "birth": "1967-11-25",
+      "death": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": [],
+      "parentFamilyId": "relfam-lglfyn"
+    },
+    "p-f14466206": {
+      "id": "p-f14466206",
+      "slug": "shchukin-viktor-egorovich-pf144662",
+      "name": "Щукин Виктор Егорович",
+      "gender": "male",
+      "birth": "?",
+      "death": "?",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": []
+    },
+    "p-14c1bf5f5": {
+      "id": "p-14c1bf5f5",
+      "slug": "staraya-alla-p14c1bf5",
+      "name": "Старая Алла",
+      "gender": "female",
+      "birth": "?",
+      "death": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": []
+    },
+    "p-b4a7b0025": {
+      "id": "p-b4a7b0025",
+      "slug": "shchukin-georgiy-konstantinovich-pb4a7b00",
+      "name": "Щукин Георгий Константинович",
+      "gender": "male",
+      "birth": "?",
+      "death": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": [],
+      "parentFamilyId": "relfam-a0h4vw"
+    },
+    "p-69e5f83d8": {
+      "id": "p-69e5f83d8",
+      "slug": "shchukin-vladimir-konstantinovich-p69e5f83",
+      "name": "Щукин Владимир Константинович",
+      "gender": "male",
+      "birth": "?",
+      "death": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": [],
+      "parentFamilyId": "relfam-a0h4vw"
+    },
+    "p-ae59ef55a": {
+      "id": "p-ae59ef55a",
+      "slug": "shchukin-viktor-viktorovich-pae59ef5",
+      "name": "Щукин Виктор Викторович",
+      "gender": "male",
+      "birth": "?",
+      "death": "?",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": [],
+      "parentFamilyId": "relfam-lglfyn"
+    },
+    "p-c0cd12f7a": {
+      "id": "p-c0cd12f7a",
+      "slug": "derevyanko-yuliya-pc0cd12f",
+      "name": "Деревянко Юлия",
+      "gender": "female",
+      "birth": "?",
+      "death": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": []
+    },
+    "p-a24a17100": {
+      "id": "p-a24a17100",
+      "slug": "shchukina-tatyana-viktorovna-pa24a171",
+      "name": "Щукина Татьяна Викторовна",
+      "gender": "female",
+      "birth": "?",
+      "death": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": [],
+      "parentFamilyId": "relfam-83a7i6"
+    },
+    "p-3f9de9533": {
+      "id": "p-3f9de9533",
+      "slug": "khrapunova-elena-pavlovna-p3f9de95",
+      "name": "Храпунова Елена Олеговна",
+      "gender": "female",
+      "birth": "?",
+      "death": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": [],
+      "parentFamilyId": "relfam-1xz3qdh"
+    },
+    "p-90a51eeea": {
+      "id": "p-90a51eeea",
+      "slug": "khrapunov-dmitriy-pavlovich-p90a51ee",
+      "name": "Храпунов Дмитрий Олегович",
+      "gender": "male",
+      "birth": "?",
+      "death": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": [],
+      "parentFamilyId": "relfam-1xz3qdh"
+    },
+    "p-1b9330422": {
+      "id": "p-1b9330422",
+      "slug": "koroleva-nataliya-fedorovna-p1b93304",
+      "name": "Королева Наталия Федоровна",
+      "gender": "female",
+      "birth": "1906-08-28",
+      "death": "1986",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": []
+    },
+    "p-991a2a396": {
+      "id": "p-991a2a396",
+      "slug": "kostanyan-darya-georgievna-p991a2a3",
+      "name": "Костанян Дарья Георгиевна",
+      "gender": "female",
+      "birth": "1997-03-17",
+      "death": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": [],
+      "parentFamilyId": "relfam-ecgj05"
+    }
+  },
+  "families": {
+    "fam-root": {
+      "id": "fam-root",
+      "parentIds": [],
+      "children": [],
+      "kind": "root"
+    },
+    "relfam-1nfx7qp": {
+      "id": "relfam-1nfx7qp",
+      "parentIds": [
+        "p-571ebe35e",
+        "p-e0dbf858b"
+      ],
+      "children": [
+        "p-d7826728a"
+      ],
+      "kind": "family"
+    },
+    "relfam-1851njg": {
+      "id": "relfam-1851njg",
+      "parentIds": [
+        "p-afb5b34f8",
+        "p-b085668eb"
+      ],
+      "children": [
+        "p-e0dbf858b",
+        "p-c407556c5"
+      ],
+      "kind": "family"
+    },
+    "relfam-1ytds9b": {
+      "id": "relfam-1ytds9b",
+      "parentIds": [
+        "p-1b9330422",
+        "p-767183929"
+      ],
+      "children": [
+        "p-b085668eb",
+        "p-4bad11ef7",
+        "p-9fd939ad4",
+        "p-6666053e8",
+        "p-760ee6456"
+      ],
+      "kind": "family"
+    },
+    "relfam-1ixrfjv": {
+      "id": "relfam-1ixrfjv",
+      "parentIds": [
+        "p-6304f0944",
+        "p-f731e37b4"
+      ],
+      "children": [
+        "p-acc12cf57",
+        "p-f464dbf4f"
+      ],
+      "kind": "family"
+    },
+    "relfam-gpis79": {
+      "id": "relfam-gpis79",
+      "parentIds": [
+        "p-760ee6456",
+        "p-a1cc02073"
+      ],
+      "children": [
+        "p-6fac29a88"
+      ],
+      "kind": "family"
+    },
+    "relfam-6fel1y": {
+      "id": "relfam-6fel1y",
+      "parentIds": [
+        "p-c407556c5"
+      ],
+      "children": [
+        "p-06eb946d5"
+      ],
+      "kind": "family"
+    },
+    "relfam-lglfyn": {
+      "id": "relfam-lglfyn",
+      "parentIds": [
+        "p-f14466206"
+      ],
+      "children": [
+        "p-f731e37b4",
+        "p-dc25ad650",
+        "p-ae59ef55a"
+      ],
+      "kind": "family"
+    },
+    "relfam-a0h4vw": {
+      "id": "relfam-a0h4vw",
+      "parentIds": [
+        "p-14c1bf5f5",
+        "p-dc25ad650"
+      ],
+      "children": [
+        "p-b4a7b0025",
+        "p-69e5f83d8"
+      ],
+      "kind": "family"
+    },
+    "relfam-83a7i6": {
+      "id": "relfam-83a7i6",
+      "parentIds": [
+        "p-ae59ef55a",
+        "p-c0cd12f7a"
+      ],
+      "children": [
+        "p-a24a17100"
+      ],
+      "kind": "family"
+    },
+    "relfam-1xz3qdh": {
+      "id": "relfam-1xz3qdh",
+      "parentIds": [
+        "p-6666053e8"
+      ],
+      "children": [
+        "p-3f9de9533",
+        "p-90a51eeea"
+      ],
+      "kind": "family"
+    },
+    "relfam-ecgj05": {
+      "id": "relfam-ecgj05",
+      "parentIds": [
+        "p-a30133bd4"
+      ],
+      "children": [
+        "p-991a2a396"
+      ],
+      "kind": "family"
+    },
+    "relfam-15h9teq": {
+      "id": "relfam-15h9teq",
+      "parentIds": [
+        "p-a30133bd4",
+        "p-e0dbf858b"
+      ],
+      "children": [],
+      "kind": "family"
+    },
+    "relfam-4hm30r": {
+      "id": "relfam-4hm30r",
+      "parentIds": [
+        "p-acc12cf57",
+        "p-d7826728a"
+      ],
+      "children": [],
+      "kind": "family"
+    },
+    "relfam-1yg9ep2": {
+      "id": "relfam-1yg9ep2",
+      "parentIds": [
+        "p-496cd5a8f",
+        "p-9fd939ad4"
+      ],
+      "children": [],
+      "kind": "family"
+    }
+  },
+  "relationships": {
+    "version": 1,
+    "parents": [
+      {
+        "parentId": "p-e0dbf858b",
+        "childId": "p-d7826728a",
+        "role": "mother"
+      },
+      {
+        "parentId": "p-571ebe35e",
+        "childId": "p-d7826728a",
+        "role": "father"
+      },
+      {
+        "parentId": "p-afb5b34f8",
+        "childId": "p-e0dbf858b",
+        "role": "father"
+      },
+      {
+        "parentId": "p-b085668eb",
+        "childId": "p-e0dbf858b",
+        "role": "mother"
+      },
+      {
+        "parentId": "p-767183929",
+        "childId": "p-b085668eb",
+        "role": "father"
+      },
+      {
+        "parentId": "p-767183929",
+        "childId": "p-4bad11ef7",
+        "role": "father"
+      },
+      {
+        "parentId": "p-767183929",
+        "childId": "p-9fd939ad4",
+        "role": "father"
+      },
+      {
+        "parentId": "p-767183929",
+        "childId": "p-6666053e8",
+        "role": "father"
+      },
+      {
+        "parentId": "p-767183929",
+        "childId": "p-760ee6456",
+        "role": "father"
+      },
+      {
+        "parentId": "p-a1cc02073",
+        "childId": "p-6fac29a88",
+        "role": "mother"
+      },
+      {
+        "parentId": "p-760ee6456",
+        "childId": "p-6fac29a88",
+        "role": "father"
+      },
+      {
+        "parentId": "p-b085668eb",
+        "childId": "p-c407556c5",
+        "role": "mother"
+      },
+      {
+        "parentId": "p-afb5b34f8",
+        "childId": "p-c407556c5",
+        "role": "father"
+      },
+      {
+        "parentId": "p-c407556c5",
+        "childId": "p-06eb946d5",
+        "role": "mother"
+      },
+      {
+        "parentId": "p-f731e37b4",
+        "childId": "p-acc12cf57",
+        "role": "father"
+      },
+      {
+        "parentId": "p-6304f0944",
+        "childId": "p-acc12cf57",
+        "role": "mother"
+      },
+      {
+        "parentId": "p-6304f0944",
+        "childId": "p-f464dbf4f",
+        "role": "mother"
+      },
+      {
+        "parentId": "p-f731e37b4",
+        "childId": "p-f464dbf4f",
+        "role": "father"
+      },
+      {
+        "parentId": "p-f14466206",
+        "childId": "p-f731e37b4",
+        "role": "father"
+      },
+      {
+        "parentId": "p-f14466206",
+        "childId": "p-dc25ad650",
+        "role": "father"
+      },
+      {
+        "parentId": "p-14c1bf5f5",
+        "childId": "p-b4a7b0025",
+        "role": "mother"
+      },
+      {
+        "parentId": "p-dc25ad650",
+        "childId": "p-b4a7b0025",
+        "role": "father"
+      },
+      {
+        "parentId": "p-14c1bf5f5",
+        "childId": "p-69e5f83d8",
+        "role": "mother"
+      },
+      {
+        "parentId": "p-dc25ad650",
+        "childId": "p-69e5f83d8",
+        "role": "father"
+      },
+      {
+        "parentId": "p-f14466206",
+        "childId": "p-ae59ef55a",
+        "role": "father"
+      },
+      {
+        "parentId": "p-c0cd12f7a",
+        "childId": "p-a24a17100",
+        "role": "mother"
+      },
+      {
+        "parentId": "p-ae59ef55a",
+        "childId": "p-a24a17100",
+        "role": "father"
+      },
+      {
+        "parentId": "p-6666053e8",
+        "childId": "p-3f9de9533",
+        "role": "father"
+      },
+      {
+        "parentId": "p-6666053e8",
+        "childId": "p-90a51eeea",
+        "role": "father"
+      },
+      {
+        "parentId": "p-1b9330422",
+        "childId": "p-b085668eb",
+        "role": "mother"
+      },
+      {
+        "parentId": "p-1b9330422",
+        "childId": "p-760ee6456",
+        "role": "mother"
+      },
+      {
+        "parentId": "p-1b9330422",
+        "childId": "p-6666053e8",
+        "role": "mother"
+      },
+      {
+        "parentId": "p-1b9330422",
+        "childId": "p-4bad11ef7",
+        "role": "mother"
+      },
+      {
+        "parentId": "p-1b9330422",
+        "childId": "p-9fd939ad4",
+        "role": "mother"
+      },
+      {
+        "parentId": "p-a30133bd4",
+        "childId": "p-991a2a396",
+        "role": "father"
+      }
+    ],
+    "spouses": [
+      {
+        "personA": "p-571ebe35e",
+        "personB": "p-e0dbf858b"
+      },
+      {
+        "personA": "p-a30133bd4",
+        "personB": "p-e0dbf858b"
+      },
+      {
+        "personA": "p-afb5b34f8",
+        "personB": "p-b085668eb"
+      },
+      {
+        "personA": "p-acc12cf57",
+        "personB": "p-d7826728a"
+      },
+      {
+        "personA": "p-496cd5a8f",
+        "personB": "p-9fd939ad4"
+      },
+      {
+        "personA": "p-760ee6456",
+        "personB": "p-a1cc02073"
+      },
+      {
+        "personA": "p-6304f0944",
+        "personB": "p-f731e37b4"
+      },
+      {
+        "personA": "p-14c1bf5f5",
+        "personB": "p-dc25ad650"
+      },
+      {
+        "personA": "p-ae59ef55a",
+        "personB": "p-c0cd12f7a"
+      },
+      {
+        "personA": "p-1b9330422",
+        "personB": "p-767183929"
+      }
+    ],
+    "siblings": [
+      {
+        "personA": "p-4bad11ef7",
+        "personB": "p-b085668eb"
+      },
+      {
+        "personA": "p-4bad11ef7",
+        "personB": "p-9fd939ad4"
+      },
+      {
+        "personA": "p-9fd939ad4",
+        "personB": "p-b085668eb"
+      }
+    ]
+  },
+  "treeLayout": {
+    "version": 1,
+    "positions": {
+      "p-06eb946d5": {
+        "x": -496.43,
+        "y": 32.46
+      },
+      "p-c407556c5": {
+        "x": -1117.18,
+        "y": 4.31
+      },
+      "p-e0dbf858b": {
+        "x": 346.27,
+        "y": 6.13
+      },
+      "p-a24a17100": {
+        "x": 1376.31,
+        "y": -19.53
+      },
+      "p-69e5f83d8": {
+        "x": 1302.89,
+        "y": 14.87
+      },
+      "p-b4a7b0025": {
+        "x": 1311.75,
+        "y": 10.46
+      },
+      "p-f464dbf4f": {
+        "x": 1338.33,
+        "y": 10.45
+      },
+      "p-acc12cf57": {
+        "x": 1358.42,
+        "y": 2.5
+      },
+      "p-d7826728a": {
+        "x": -395.74,
+        "y": 59.14
+      },
+      "p-991a2a396": {
+        "x": 613.92,
+        "y": -34.45
+      },
+      "p-571ebe35e": {
+        "x": -231.43,
+        "y": 7.95
+      }
+    },
+    "routes": {}
+  }
+}

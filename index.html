@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2ea">
+  <meta name="description" content="Пустой шаблон интерактивной семейной родословной">
+  <title>Моя родословная · Семейная летопись</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body class="tree-page">
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Семейная летопись — главная">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 44 44" fill="none"><path d="M22 37V19M22 25C16 25 11 21 11 15c6 0 11 4 11 10Zm0-7c0-6 4-11 10-11 0 6-4 11-10 11Zm0 13c6 0 10-4 10-10-6 0-10 4-10 10ZM12 37h20" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="brand-copy"><strong>Семейная летопись</strong><small>ваша семейная родословная</small></span>
+      </a>
+      <div class="topbar-actions">
+        <span class="save-state" id="saveState" aria-live="polite"><i></i> Загружаем архив…</span>
+        <button class="mode-button" id="modeToggle" type="button" aria-pressed="false">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10s2.5-5 7-5 7 5 7 5-2.5 5-7 5-7-5-7-5Z"/><circle cx="10" cy="10" r="2"/></svg>
+          <span>Режим просмотра</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <div class="demo-ribbon"><span class="demo-ribbon-dot"></span><strong>ПУСТОЙ ШАБЛОН</strong><span>Начните с первого известного родственника — карточка создастся автоматически.</span></div>
+
+      <section class="page-intro">
+        <div class="intro-copy">
+          <div class="eyebrow"><span></span> ИСТОРИЯ ВАШЕЙ СЕМЬИ</div>
+          <h1>Ваша семья<br><em>в одном древе.</em></h1>
+          <p>Добавляйте родственников, отмечайте семейные связи и заполняйте карточки биографиями, фотографиями и архивными источниками.</p>
+        </div>
+        <div class="intro-stats" aria-label="Сведения о древе">
+          <div><strong id="peopleCount">—</strong><span>человек</span></div>
+          <div class="stat-divider"></div>
+          <div><strong id="generationCount">—</strong><span>поколения</span></div>
+          <div class="intro-seal" aria-hidden="true">✳</div>
+        </div>
+      </section>
+
+      <section class="tree-toolbar" aria-label="Управление древом">
+        <div class="search-wrap">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.7" cy="8.7" r="5.8"/><path d="m13 13 4 4"/></svg>
+          <input id="searchInput" type="search" placeholder="Найти человека по имени…" autocomplete="off" aria-label="Найти человека">
+          <kbd>⌘ K</kbd>
+          <div id="searchResults" class="search-results" hidden></div>
+        </div>
+        <div class="toolbar-right">
+          <button class="add-main-button" id="addRelativeButton" type="button" disabled>
+            <span>＋</span> Добавить человека
+          </button>
+          <div class="zoom-controls" aria-label="Масштаб дерева">
+            <button id="zoomOut" type="button" aria-label="Уменьшить масштаб">−</button>
+            <span id="zoomLabel">100%</span>
+            <button id="zoomIn" type="button" aria-label="Увеличить масштаб">＋</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="edit-hint" id="editHint" hidden>
+        <span class="edit-hint-icon">✎</span>
+        <span><strong>Режим редактирования включён.</strong> Перетаскивайте карточки и круглые узлы на линиях — это меняет только отображение и сохраняется в <code>data/family.json</code>. Родственные связи добавляйте и удаляйте только через «Редактировать родственные связи» в панели «Навигатор».</span>
+        <button type="button" id="dismissEditHint" aria-label="Скрыть подсказку">×</button>
+      </div>
+
+      <div class="workspace-grid">
+        <section class="tree-panel" aria-labelledby="treeHeading">
+          <div class="panel-heading">
+            <div><span class="panel-kicker">СВЯЗИ И ПОКОЛЕНИЯ</span><h2 id="treeHeading">Родословное древо</h2></div>
+            <div class="tree-legend"><span class="legend-line"></span> прямая ветвь выбранного человека</div>
+          </div>
+          <div class="tree-scroll" id="treeScroll" tabindex="0" aria-label="Прокручиваемая область семейного древа">
+            <div class="tree-world" id="treeWorld">
+              <svg class="tree-connectors" id="treeConnectors" aria-hidden="true"></svg>
+              <div class="tree-root" id="treeRoot" aria-live="polite"><div class="loading-state">Загружаем семейный архив…</div></div>
+            </div>
+          </div>
+          <div class="tree-footnote"><span class="tree-footnote-icon">↔</span> Прокручивайте древо по горизонтали. В режиме редактирования можно перетаскивать карточки и круглые узлы на линиях: меняется только раскладка, а родственные связи задаются через меню настройки связей.</div>
+        </section>
+
+        <aside class="inspector-panel" id="inspectorPanel" aria-live="polite">
+          <div class="inspector-topline"><span>НАВИГАТОР</span><span class="inspector-index">01 / <b>01</b></span></div>
+          <div id="inspectorContent" class="inspector-content">
+            <div class="empty-inspector"><span class="empty-branch">✳</span><h3>Выберите человека</h3><p>Ветка прямого родства подсветится на древе. По имени можно перейти в полную карточку.</p></div>
+          </div>
+          <div class="inspector-footer"><span class="mini-leaf">✦</span> Семейные связи · архив · память</div>
+        </aside>
+      </div>
+
+      <footer class="page-footer"><span>СЕМЕЙНАЯ ЛЕТОПИСЬ</span><span>Правки вносите локально, затем отправляйте файлы в GitHub</span></footer>
+    </main>
+  </div>
+
+  <dialog class="modal" id="addDialog" aria-labelledby="addDialogTitle">
+    <form id="addPersonForm" method="dialog" class="modal-card">
+      <div class="modal-heading">
+        <div><span class="panel-kicker">НОВАЯ ЗАПИСЬ</span><h2 id="addDialogTitle">Добавить человека</h2></div>
+        <button class="modal-close" type="button" id="closeAddDialog" aria-label="Закрыть">×</button>
+      </div>
+      <p class="modal-context" id="modalContext">Сначала создайте карточку. Родственные связи можно добавить сразу после этого или позже через панель «Навигатор».</p>
+      <div class="modal-two-col">
+        <div><label class="field-label" for="newPersonName">Полное имя</label><input class="field-control" id="newPersonName" name="name" required maxlength="120" placeholder="Например, Мария Иванова"></div>
+        <div><label class="field-label" for="newPersonGender">Пол</label><select class="field-control" id="newPersonGender" name="gender"><option value="unknown">Не указан</option><option value="female">Женский</option><option value="male">Мужской</option></select></div>
+      </div>
+      <div class="modal-two-col">
+        <div><label class="field-label" for="newPersonBirth">Дата рождения</label><input class="field-control" id="newPersonBirth" name="birth" placeholder="ГГГГ-ММ-ДД или только год"></div>
+        <div><label class="field-label" for="newPersonDeath">Дата смерти</label><input class="field-control" id="newPersonDeath" name="death" placeholder="Оставьте пустым, если жив(а)"></div>
+      </div>
+      <div class="modal-actions"><button class="button-secondary" type="button" id="cancelAdd">Отмена</button><button class="button-primary" type="submit">Создать карточку <span>→</span></button></div>
+    </form>
+  </dialog>
+
+  <dialog class="modal relationships-modal" id="relationshipsDialog" aria-labelledby="relationshipsTitle">
+    <form id="relationshipsForm" method="dialog" class="modal-card">
+      <div class="modal-heading">
+        <div><span class="panel-kicker">СВЯЗИ ЧЕЛОВЕКА</span><h2 id="relationshipsTitle">Редактировать ближайших родственников</h2></div>
+        <button class="modal-close" type="button" id="closeRelationshipsDialog" aria-label="Закрыть">×</button>
+      </div>
+      <p class="modal-context" id="relationshipsContext"></p>
+      <div class="relationship-picker-grid" id="relationshipPickerGroups">
+        <section class="relationship-picker-group" data-relation-group="mothers" data-multiple="false">
+          <h3>Мать <span class="relationship-limit">один человек</span></h3>
+          <div class="relationship-picked-row"><span>Выбрана:</span><div class="relationship-picked-values" data-picked-relationships="mothers"></div></div>
+          <label class="sr-only" for="relationshipSearchMothers">Поиск матери</label>
+          <input class="field-control" id="relationshipSearchMothers" data-relationship-search="mothers" type="search" placeholder="Введите имя матери…" autocomplete="off" aria-controls="relationshipSuggestionsMothers" aria-expanded="false">
+          <div class="relationship-suggestions" id="relationshipSuggestionsMothers" data-relationship-suggestions="mothers" role="listbox" hidden></div>
+        </section>
+        <section class="relationship-picker-group" data-relation-group="fathers" data-multiple="false">
+          <h3>Отец <span class="relationship-limit">один человек</span></h3>
+          <div class="relationship-picked-row"><span>Выбран:</span><div class="relationship-picked-values" data-picked-relationships="fathers"></div></div>
+          <label class="sr-only" for="relationshipSearchFathers">Поиск отца</label>
+          <input class="field-control" id="relationshipSearchFathers" data-relationship-search="fathers" type="search" placeholder="Введите имя отца…" autocomplete="off" aria-controls="relationshipSuggestionsFathers" aria-expanded="false">
+          <div class="relationship-suggestions" id="relationshipSuggestionsFathers" data-relationship-suggestions="fathers" role="listbox" hidden></div>
+        </section>
+        <section class="relationship-picker-group" data-relation-group="spouses" data-multiple="true">
+          <h3>Супруги <span class="relationship-limit">можно несколько · через запятую</span></h3>
+          <div class="relationship-picked-row"><span>Выбраны:</span><div class="relationship-picked-values" data-picked-relationships="spouses"></div></div>
+          <label class="sr-only" for="relationshipSearchSpouses">Поиск супругов</label>
+          <input class="field-control" id="relationshipSearchSpouses" data-relationship-search="spouses" type="search" placeholder="Введите имя супруга или супруги…" autocomplete="off" aria-controls="relationshipSuggestionsSpouses" aria-expanded="false">
+          <div class="relationship-suggestions" id="relationshipSuggestionsSpouses" data-relationship-suggestions="spouses" role="listbox" hidden></div>
+        </section>
+        <section class="relationship-picker-group" data-relation-group="siblings" data-multiple="true">
+          <h3>Братья и сёстры <span class="relationship-limit">можно несколько · через запятую</span></h3>
+          <div class="relationship-picked-row"><span>Выбраны:</span><div class="relationship-picked-values" data-picked-relationships="siblings"></div></div>
+          <label class="sr-only" for="relationshipSearchSiblings">Поиск братьев и сестёр</label>
+          <input class="field-control" id="relationshipSearchSiblings" data-relationship-search="siblings" type="search" placeholder="Введите имя…" autocomplete="off" aria-controls="relationshipSuggestionsSiblings" aria-expanded="false">
+          <div class="relationship-suggestions" id="relationshipSuggestionsSiblings" data-relationship-suggestions="siblings" role="listbox" hidden></div>
+        </section>
+        <section class="relationship-picker-group" data-relation-group="children" data-multiple="true">
+          <h3>Дети <span class="relationship-limit">можно несколько · через запятую</span></h3>
+          <div class="relationship-picked-row"><span>Выбраны:</span><div class="relationship-picked-values" data-picked-relationships="children"></div></div>
+          <label class="sr-only" for="relationshipSearchChildren">Поиск детей</label>
+          <input class="field-control" id="relationshipSearchChildren" data-relationship-search="children" type="search" placeholder="Введите имя ребёнка…" autocomplete="off" aria-controls="relationshipSuggestionsChildren" aria-expanded="false">
+          <div class="relationship-suggestions" id="relationshipSuggestionsChildren" data-relationship-suggestions="children" role="listbox" hidden></div>
+        </section>
+      </div>
+      <p class="relationship-help">Начните вводить имя в нужной графе и выберите человека из подсказок. Мать и отец указываются по одному; супругов, братьев и сестёр и детей можно добавить несколько. Связь родитель–ребёнок сохраняется с обеих сторон.</p>
+      <div class="modal-actions"><button class="button-secondary" type="button" id="cancelRelationships">Отмена</button><button class="button-primary" type="submit">Сохранить связи <span>✓</span></button></div>
+    </form>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
