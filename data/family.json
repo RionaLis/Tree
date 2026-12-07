@@ -479,22 +479,44 @@
       "gender": "female",
       "birth": "1970-08-23",
       "death": "",
-      "birthPlace": "",
+      "birthPlace": "Москва",
       "deathPlace": "",
       "residence": "",
-      "occupation": "",
-      "education": "",
-      "educationLevel": "unknown",
+      "occupation": "Корректор",
+      "education": "Московский авиационний институт (МАИ), Инженер-системотехник",
+      "educationLevel": "higher",
       "rank": "",
       "awards": "",
       "burialPlace": "",
       "biography": "",
       "stories": "",
       "customFacts": [],
-      "facts": [],
+      "facts": [
+        {
+          "date": "1988",
+          "title": "Окончила школу №379",
+          "description": ""
+        },
+        {
+          "date": "1988",
+          "title": "Поступила МАИ",
+          "description": ""
+        },
+        {
+          "date": "1993",
+          "title": "Окончила МАИ",
+          "description": ""
+        },
+        {
+          "date": "11-06-1992",
+          "title": "Свадьба",
+          "description": ""
+        }
+      ],
       "archives": [],
       "photos": [],
-      "documents": []
+      "documents": [],
+      "parentFamilyId": "relfam-kg0ffs"
     },
     "p-f464dbf4f": {
       "id": "p-f464dbf4f",
@@ -649,17 +671,17 @@
       "slug": "shchukin-viktor-viktorovich-pae59ef5",
       "name": "Щукин Виктор Викторович",
       "gender": "male",
-      "birth": "?",
-      "death": "?",
-      "birthPlace": "",
-      "deathPlace": "",
-      "residence": "",
+      "birth": "1967-07-06",
+      "death": "2016-09-20",
+      "birthPlace": "Москва",
+      "deathPlace": "Москва",
+      "residence": "Москва",
       "occupation": "",
-      "education": "",
-      "educationLevel": "unknown",
+      "education": "Моско́вский госуда́рственный тексти́льный университе́т им. А. Н. Косы́гина, инженер-теплотехник",
+      "educationLevel": "higher",
       "rank": "",
       "awards": "",
-      "burialPlace": "",
+      "burialPlace": "Строкинское кладбище",
       "biography": "",
       "stories": "",
       "customFacts": [],
@@ -672,15 +694,15 @@
     "p-c0cd12f7a": {
       "id": "p-c0cd12f7a",
       "slug": "derevyanko-yuliya-pc0cd12f",
-      "name": "Деревянко Юлия",
+      "name": "Деревянко Юлия Евгеньевна",
       "gender": "female",
-      "birth": "?",
+      "birth": "1971-02-11",
       "death": "",
-      "birthPlace": "",
+      "birthPlace": "Москва",
       "deathPlace": "",
       "residence": "",
       "occupation": "",
-      "education": "",
+      "education": "Историко-архивный институт (РГГУ)",
       "educationLevel": "unknown",
       "rank": "",
       "awards": "",
@@ -816,6 +838,60 @@
       "photos": [],
       "documents": [],
       "parentFamilyId": "relfam-ecgj05"
+    },
+    "p-329948fb0": {
+      "id": "p-329948fb0",
+      "slug": "gorshkova-svetlana-mikhaylovna-p329948f",
+      "name": "Горшкова Светлана Михайловна",
+      "gender": "female",
+      "birth": "1938-05-25",
+      "death": "",
+      "birthPlace": "Ленинград",
+      "deathPlace": "",
+      "residence": "",
+      "occupation": "Корректор",
+      "education": "Московский городской педагогический институт им. Крупской (МГПУ), учитель руччкого языка и литературы",
+      "educationLevel": "higher",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "Пережила блокаду Ленинграда",
+      "customFacts": [],
+      "facts": [],
+      "archives": [],
+      "photos": [],
+      "documents": []
+    },
+    "p-b61d38640": {
+      "id": "p-b61d38640",
+      "slug": "rudolf-fikensher-pb61d386",
+      "name": "Рудольф Фикеншер",
+      "gender": "male",
+      "birth": "1929",
+      "death": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "residence": "Плауэн",
+      "occupation": "Инженер-наладчик печатных станков",
+      "education": "",
+      "educationLevel": "unknown",
+      "rank": "",
+      "awards": "",
+      "burialPlace": "",
+      "biography": "",
+      "stories": "",
+      "customFacts": [],
+      "facts": [
+        {
+          "date": "1960-е",
+          "title": "Приезд в Москву",
+          "description": ""
+        }
+      ],
+      "archives": [],
+      "photos": [],
+      "documents": []
     }
   },
   "families": {
@@ -905,6 +981,17 @@
         "p-f731e37b4",
         "p-dc25ad650",
         "p-ae59ef55a"
+      ],
+      "kind": "family"
+    },
+    "relfam-kg0ffs": {
+      "id": "relfam-kg0ffs",
+      "parentIds": [
+        "p-329948fb0",
+        "p-b61d38640"
+      ],
+      "children": [
+        "p-6304f0944"
       ],
       "kind": "family"
     },
@@ -1157,6 +1244,16 @@
         "parentId": "p-a30133bd4",
         "childId": "p-991a2a396",
         "role": "father"
+      },
+      {
+        "parentId": "p-329948fb0",
+        "childId": "p-6304f0944",
+        "role": "mother"
+      },
+      {
+        "parentId": "p-b61d38640",
+        "childId": "p-6304f0944",
+        "role": "father"
       }
     ],
     "spouses": [
@@ -1244,16 +1341,16 @@
         "y": 10.46
       },
       "p-f464dbf4f": {
-        "x": 1338.33,
-        "y": 10.45
+        "x": 256.71,
+        "y": 12.78
       },
       "p-acc12cf57": {
-        "x": 1358.42,
-        "y": 2.5
+        "x": 1136.17,
+        "y": 8.97
       },
       "p-d7826728a": {
-        "x": -395.74,
-        "y": 59.14
+        "x": -405.17,
+        "y": 137.76
       },
       "p-991a2a396": {
         "x": 613.92,
@@ -1262,6 +1359,42 @@
       "p-571ebe35e": {
         "x": -231.43,
         "y": 7.95
+      },
+      "p-f731e37b4": {
+        "x": -694.21,
+        "y": -12.94
+      },
+      "p-6304f0944": {
+        "x": -1222.72,
+        "y": -1.78
+      },
+      "p-329948fb0": {
+        "x": -227.12,
+        "y": -3.87
+      },
+      "p-b61d38640": {
+        "x": -179.65,
+        "y": -1.2
+      },
+      "p-14c1bf5f5": {
+        "x": 552.89,
+        "y": -1.18
+      },
+      "p-dc25ad650": {
+        "x": 566.73,
+        "y": -4.03
+      },
+      "p-ae59ef55a": {
+        "x": 515.45,
+        "y": 5.13
+      },
+      "p-c0cd12f7a": {
+        "x": 516.33,
+        "y": 11.32
+      },
+      "p-f14466206": {
+        "x": 663.85,
+        "y": 0.72
       }
     },
     "routes": {}

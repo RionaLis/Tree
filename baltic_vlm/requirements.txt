@@ -1,0 +1,7 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Локальное воспроизведение расчётов: numpy, pandas, matplotlib.
+Версии — минимально необходимые (проверено на 3.10–3.12)."""
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
