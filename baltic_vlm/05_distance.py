@@ -200,28 +200,67 @@ plt.rcParams.update({'axes.grid': False, 'font.size': 10})
 fig, ax = plt.subplots(figsize=(11.5, 11))
 ax.set_facecolor('#e8eff5')
 lon0, lon1, lat0, lat1 = 128, 226, 37, 74
-try:
+def draw_land_robust(ax_, lon0_, lon1_, lat0_, lat1_,
+                     face='#f5f2ea', edge='#b3ac9b', lw=0.3, z=1):
+    """Суша Natural Earth без артефактов: кольца с разрывами >180° режутся
+    на куски, каждый рисуется трижды со сдвигами -360/0/+360 (вид clipping)."""
     gj = json.load(open(f'{BASE}/data/ne_50m_land.geojson'))
-    patches = []
     for feat in gj['features']:
         geom = feat['geometry']
         polys = [geom['coordinates']] if geom['type'] == 'Polygon' else geom['coordinates']
         for poly in polys:
             ring = np.asarray(poly[0])
-            lons = ring[:, 0]
-            # кольца, пересекающие антимеридиан: единообразно сдвигаем в 0..360
-            if lons.max() - lons.min() > 180:
-                lons = np.where(lons < 0, lons + 360, lons)
+            if ring.shape[0] < 3: continue
+            lo = ring[:, 0]
+            jump = np.abs(np.diff(lo)) > 180
+            if jump.any():
+                idx = np.where(jump)[0]
+                starts = np.concatenate([[0], idx + 1])
+                ends = np.concatenate([idx + 1, [len(lo)]])
+                pieces = [ring[s:e] for s, e in zip(starts, ends) if e - s >= 2]
             else:
-                lons = lons % 360
-            ring = np.column_stack([lons, ring[:, 1]])
-            if ring[:,0].min() > lon1 or ring[:,0].max() < lon0: continue
-            if ring[:,1].min() > lat1 or ring[:,1].max() < lat0: continue
-            patches.append(MplPoly(ring, closed=True))
-    ax.add_collection(PatchCollection(patches, facecolor='#f5f2ea', edgecolor='#b3ac9b',
-                                      linewidth=0.3, zorder=1))
-except Exception as e:
-    print('land skip:', e)
+                pieces = [ring]
+            for piece in pieces:
+                plo = piece[:, 0]
+                for off in (-360.0, 0.0, 360.0):
+                    x = plo + off
+                    y = piece[:, 1]
+                    if (x.min() > lon1_ or x.max() < lon0_ or
+                            y.min() > lat1_ or y.max() < lat0_): continue
+                    ax_.fill(x, y, color=face, zorder=z, linewidth=lw,
+                             edgecolor=edge)
+
+def draw_plates_robust(ax_, lon0_, lon1_, lat0_, lat1_,
+                       color='#8a8a8a', lw=0.9, z=2):
+    """Границы литосферных плит (Bird, 2003) тем же приёмом."""
+    gj = json.load(open(f'{BASE}/data/plate_boundaries.json'))
+    for feat in gj['features']:
+        g = feat['geometry']
+        lines = (g['coordinates'] if g['type'] == 'MultiLineString'
+                 else [g['coordinates']] if g['type'] == 'LineString' else [])
+        for ln in lines:
+            if len(ln) < 2: continue
+            seg = np.asarray([(p[0], p[1]) for p in ln])
+            lo = seg[:, 0]
+            jump = np.abs(np.diff(lo)) > 180
+            if jump.any():
+                idx = np.where(jump)[0]
+                starts = np.concatenate([[0], idx + 1])
+                ends = np.concatenate([idx + 1, [len(lo)]])
+                pieces = [seg[s:e] for s, e in zip(starts, ends) if e - s >= 2]
+            else:
+                pieces = [seg]
+            for piece in pieces:
+                plo = piece[:, 0]
+                for off in (-360.0, 0.0, 360.0):
+                    x = plo + off
+                    y = piece[:, 1]
+                    if (x.min() > lon1_ or x.max() < lon0_ or
+                            y.min() > lat1_ or y.max() < lat0_): continue
+                    ax_.plot(x, y, color=color, lw=lw, zorder=z)
+
+draw_land_robust(ax, lon0, lon1, lat0, lat1)
+draw_plates_robust(ax, lon0, lon1, lat0, lat1)
 ax.set_xlim(lon0, lon1); ax.set_ylim(lat0, lat1)
 ax.set_aspect(1.0/np.cos(np.radians(55)))
 
@@ -309,8 +348,15 @@ ax.legend(loc='upper left', fontsize=9, framealpha=0.95,
           title_fontsize=8.5)
 ax.set_title('Камчатское землетрясение M8.8 (29.07.2025):\nрадиус «чувствительности» постоянных станций ГНСС (NGL, IGS20)',
              fontsize=13)
+fig.text(0.045, 0.012, 'Как рассчитан радиус зон: ступени 113 станций затухают степенным законом '
+         'dH = 21834·r^(−1.07) мм (робастный фит, 37 станций, r ≥ 350 км); '
+         'изолиния 100 мм — по данным\n(SKUR 1865 мм на 340 км, ESSO 85 мм на 409 км); '
+         'изолинии 30 и 10 мм — из фита; порог шума ~7 мм. Для других событий: '
+         'r(M) = r_K·10^(0.701·(M−8.8)) — масштабирование по сейсмическому моменту. '
+         'Границы плит — Bird (2003).',
+         fontsize=8.0, va='bottom', ha='left')
 ax.set_xlabel('Долгота, °E'); ax.set_ylabel('Широта, °N')
-fig.subplots_adjust(left=0.06, right=0.985, top=0.94, bottom=0.06)
+fig.subplots_adjust(left=0.06, right=0.985, top=0.94, bottom=0.085)
 fig.savefig(f'{FIG}/fig10_sensing_map.png', dpi=170)
 plt.close(fig)
 import gc; gc.collect()
